@@ -1,0 +1,26 @@
+Futbolcu;Cristiano Ronaldo;Real Madrid;95;88;92;85;100;Clutch Player
+Futbolcu;Lionel Messi;Barcelona;92;95;90;88;95;Legend
+Futbolcu;Kylian Mbappe;PSG;90;85;88;90;100;Finisher
+Futbolcu;Kevin De Bruyne;Manchester City;85;92;88;82;90;Captain
+Futbolcu;Erling Haaland;Manchester City;88;80;95;85;95;Veteran
+Futbolcu;Mohamed Salah;Liverpool;90;85;92;88;100;Clutch Player
+Futbolcu;Harry Kane;Tottenham;85;90;88;85;90;Legend
+Futbolcu;Vinicius Junior;Real Madrid;92;88;90;90;95;Finisher
+
+Basketbolcu;LeBron James;Lakers;90;95;88;85;100;Clutch Player
+Basketbolcu;Stephen Curry;Warriors;95;85;92;80;95;Legend
+Basketbolcu;Kevin Durant;Nets;88;92;90;85;100;Finisher
+Basketbolcu;Giannis Antetokounmpo;Bucks;85;90;95;88;95;Captain
+Basketbolcu;Nikola Jokic;Nuggets;90;88;92;85;90;Veteran
+Basketbolcu;Luka Doncic;Mavericks;92;90;88;82;100;Clutch Player
+Basketbolcu;Joel Embiid;76ers;88;85;90;85;95;Finisher
+Basketbolcu;Jayson Tatum;Celtics;90;88;92;88;100;Legend
+
+Voleybolcu;Melissa Vargas;Turkey;95;92;90;85;100;Clutch Player
+Voleybolcu;Zehra Gunes;Turkey;88;90;95;82;95;Captain
+Voleybolcu;Eda Erdem;D;85;88;92;85;90;Veteran
+Voleybolcu;Tugba Senoglu;Turkey;90;85;88;88;95;Finisher
+Voleybolcu;Hande Baladin;Turkey;88;90;85;85;100;Legend
+Voleybolcu;Ismail Efe;Turkey;92;88;90;82;95;Clutch Player
+Voleybolcu;Adelina;Romania;85;92;88;85;90;Finisher
+Voleybolcu;Gizem Orge;Turkey;90;85;92;88;100;Veteran
